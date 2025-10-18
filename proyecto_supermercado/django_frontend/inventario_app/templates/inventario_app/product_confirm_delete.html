@@ -1,0 +1,12 @@
+<!doctype html>
+<html>
+<head><meta charset="utf-8"><title>Eliminar producto</title></head>
+<body>
+<h1>Eliminar producto</h1>
+<p>¿Desea eliminar el producto <strong>{{ product.nombre }}</strong>?</p>
+<form method="post">{% csrf_token %}
+    <button type="submit">Sí, eliminar</button>
+    <a href="/">Cancelar</a>
+</form>
+</body>
+</html>

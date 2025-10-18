@@ -1,0 +1,31 @@
+<!doctype html>
+<html>
+<head><meta charset="utf-8"><title>Productos</title></head>
+<body>
+<h1>Lista de productos</h1>
+<p><a href="/create/">Crear nuevo producto</a></p>
+{% if messages %}
+    <ul>
+    {% for m in messages %}<li>{{ m }}</li>{% endfor %}
+    </ul>
+{% endif %}
+<table border="1" cellpadding="5" cellspacing="0">
+    <tr><th>Nombre</th><th>Categoría</th><th>Precio</th><th>Cantidad</th><th>Acciones</th></tr>
+    {% for p in products %}
+    <tr>
+        <td>{{ p.nombre }}</td>
+        <td>{{ p.categoria }}</td>
+        <td>{{ p.precio }}</td>
+        <td>{{ p.cantidad }}</td>
+        <td>
+            <a href="/productos/{{ p.id }}/">Ver</a> |
+            <a href="/edit/{{ p.id }}/">Editar</a> |
+            <a href="/delete/{{ p.id }}/">Eliminar</a>
+        </td>
+    </tr>
+    {% empty %}
+    <tr><td colspan="5">No hay productos</td></tr>
+    {% endfor %}
+</table>
+</body>
+</html>

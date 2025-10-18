@@ -1,0 +1,11 @@
+[
+  {
+    "id": "1111-2222-3333",
+    "nombre": "Leche Entera 1L",
+    "categoria": "Lácteos",
+    "descripcion": "Leche pasteurizada",
+    "precio": 1.25,
+    "cantidad": 30,
+    "fecha_vencimiento": "2025-10-30"
+  }
+]
